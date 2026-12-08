@@ -8,16 +8,12 @@
 
 ### 🚀 About Me
 
-I am a passionate **web developer** with **3 year** of experience in building **responsive**, **interactive**, and **modern web applications** using **React**, **JavaScript**, **Bootstrap**, and **Tailwind CSS**. My mission is to create visually appealing and user-friendly web solutions that enhance user experience and meet business goals.
-
-### 🌸 Current Project
-
-I am currently working on **Phoolwalee**, an online flower delivery app based on the **MERN stack**. This project focuses on providing a seamless user experience for customers ordering flowers online.
+Full Stack Developer with 4 years of professional web development experience building scalable, production-grade applications using React.js, Next.js, JavaScript and TypeScript. Experienced in developing enterprise admin panels, RESTful APIs, role-based access control (RBAC), permission management, complex forms and state management. Skilled in frontend architecture, Node.js, Express.js, API integration, backend development and application performance optimization. Experienced in delivering enterprise, travel and business management applications with end-to-end project ownership.
 
 ### 🌟 Connect with Me
 
 - 🌐 **Website**: [Portfolio](https://your-portfolio-url.com)  
-- 💼 **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/gauravdev)  
+- 💼 **LinkedIn**: [LinkedIn]([https://www.linkedin.com/in/gauravdev](https://www.linkedin.com/in/gaurav-dev-031a65141/))  
 - 📧 **Email**: [subhamkr1995dob@gmail.com](mailto:subhamkr1995dob@gmail.com)  
 
 ---
