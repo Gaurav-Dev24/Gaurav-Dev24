@@ -13,7 +13,7 @@ Full Stack Developer with 4 years of professional web development experience bui
 ### 🌟 Connect with Me
 
 - 🌐 **Website**: [Portfolio](https://your-portfolio-url.com)  
-- 💼 **LinkedIn**: [LinkedIn]([https://www.linkedin.com/in/gauravdev](https://www.linkedin.com/in/gaurav-dev-031a65141/))  
+- 💼 **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/gaurav-dev-031a65141/)  
 - 📧 **Email**: [subhamkr1995dob@gmail.com](mailto:subhamkr1995dob@gmail.com)  
 
 ---
